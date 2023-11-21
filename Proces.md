@@ -51,4 +51,12 @@ CSS toe te voegen.
     </header>
 ```
 
+# Integratie
+
+# Testen
+> Lighthouse test <br>
+
+![Screenshot 2023-11-21 at 18 07 58](https://github.com/xxdaniquee/look-and-feel-living-styleguide/assets/128936068/53fa375d-3016-4704-bfda-954203bd263d)
+
+
 
